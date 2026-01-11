@@ -26,4 +26,4 @@ include '../../includes/navbar.inc.php';
 
 <?php
 include '../../includes/footer.inc.php';
-?>
+?>  

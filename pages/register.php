@@ -1,6 +1,6 @@
 <?php
-include '../../includes/header.inc.php';
-include '../../includes/navbar.inc.php';
+include '../includes/header.inc.php';
+include '../includes/navbar.inc.php';
 
 ?>
 <form class="col-md-8 col-lg-6 mx-auto">
@@ -26,5 +26,5 @@ include '../../includes/navbar.inc.php';
 </form>
    
   <?php
-  include '../../includes/footer.inc.php';
+  include '../includes/footer.inc.php';
   ?>

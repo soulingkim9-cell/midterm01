@@ -17,10 +17,10 @@
             Account
           </a>
           <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="/BCSY3A/pages/auth/login.php">Login</a></li>
-
+            <li><a class="dropdown-item" href="/BCSY3A/pages/login.php">Login</a></li>
+            
             <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="/BCSY3A/pages/auth/register.php">Regisster</a></li>
+            <li><a class="dropdown-item" href="/BCSY3A/pages/register.php">Regisster</a></li>
             
             
           </ul>
@@ -31,7 +31,7 @@
       </ul>
       <form class="d-flex" role="search">
         <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-        <button class="btn btn-outline-success" type="submit">Search</button>
+        <button class="btn btn-outline-success" type="submit" >Search</button>
       </form>
     </div>
   </div>
