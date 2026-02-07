@@ -1,5 +1,38 @@
 <?php 
 
+function usernameExists($username)
+{
+    global $db;
+
+    $query = $db->prepare("SELECT * FROM tbl_users WHERE username = ?");
+    $query->bind_param("s", $username);
+    $query->execute();
+
+    $result = $query->get_result();
+
+    if ($result->num_rows > 0) {
+        return true;
+    }
+    return false;
+}
+function registerUser($name, $username, $passwd)
+{
+    global $db;
+
+    // (Optional but recommended) hash password
+    $hashedPassword = password_hash($passwd, PASSWORD_DEFAULT);
+
+    $query = $db->prepare(
+        "INSERT INTO tbl_users (name, username, passwd) VALUES (?, ?, ?)"
+    );
+    $query->bind_param("sss", $name, $username, $hashedPassword);
+    $query->execute();
+
+    if ($db->affected_rows > 0) {
+        return true;
+    }
+    return false;
+}
 function loginUserIn($username, $passwd)
 {
   global $db;
