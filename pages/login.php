@@ -7,7 +7,7 @@
     $passwd = trim($_POST['passwd']);
   if (empty($username)) {
     $usernameErr = 'please input username!';
-  }
+  }           
     if (empty($passwd)) {
       $passwdErr = 'please input password!';
     }

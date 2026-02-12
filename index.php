@@ -7,7 +7,7 @@ $user = loggedInUser();
 include './includes/header.inc.php';
 include './includes/navbar.inc.php';
 
-$available_pages = ['register', 'login', 'dashboard', 'logout'];
+$available_pages = ['register', 'login', 'dashboard', 'logout', 'profile'];
 $logged_in_pages = ['dashboard'];
 $non_logged_in_pages = ['login', 'register'];
 
